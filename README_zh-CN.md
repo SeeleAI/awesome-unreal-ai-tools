@@ -22,90 +22,99 @@
 
 ## SeeleAI 开源插件
 
-- **[seele-scatter-regions](https://github.com/SeeleAI/seele-scatter-regions)** · ★ 6 · MIT · 未声明
+- **[seele-scatter-regions](https://github.com/SeeleAI/seele-scatter-regions)** · ★ 7 · MIT · UE5.5 / 5.8（Win64）
 
-  SeeleAI 开源的 Unreal 区域散布工作流插件项目，展示程序化放置和面向美术的编辑器工作流如何围绕 Unreal 组织。
-- **[Seele-art-unreal](https://github.com/SeeleAI/Seele-art-unreal)** · ★ 2 · MIT · 未声明
+  按区域散布的编辑器插件，可用随机种子和 Static Mesh 配方布置村庄、农田与墓地。
+- **[Seele-art-unreal](https://github.com/SeeleAI/Seele-art-unreal)** · ★ 2 · MIT · UE5.5 / 5.8（Win64）
 
-  SeeleAI 开源的 Unreal 美术与工作流插件项目，为美术和技术用户提供可复用 Unreal 美术生产工具及自动化模式的公开参考。
+  将 Seele Web 中的 FBX、GLB、glTF、OBJ 资产及可选贴图导入 Unreal Editor。
 
 ## 精选 AI 工具
 
-> ★ Star 数量核验于 2026-08-29，后续可能随时间变化。
+> ★ GitHub Star 数量核验于 2026-12-01。
 
 ### 🧩 编辑器工具集
 
-- **[VibeUE](https://github.com/kevinpbuckley/VibeUE)** · ★ 638 · MIT · UE5.8+
+- **[VibeUE](https://github.com/kevinpbuckley/VibeUE)** · ★ 847 · MIT · UE5.9 Preview / UE5.8
 
-  面向 Unreal Engine 的 Vibe Coding 工具，将基于 MCP 的编辑器控制与 AI 辅助开发流程结合起来，适合自然语言操作项目、快速原型和探索 AI 工具集如何融入编辑器工作流。
-- **[UnrealBridge](https://github.com/TornLux/UnrealBridge)** · ★ 297 · MIT · UE5
+  为 Unreal 原生 MCP 扩展编辑器工具和领域 Skill。主分支面向 UE 5.9 Preview，UE 5.8 使用 [`5-8` 分支](https://github.com/kevinpbuckley/VibeUE/tree/5-8)。
+- **[UnrealBridge](https://github.com/TornLux/UnrealBridge)** · ★ 316 · MIT · UE5.3+
 
-  类型化的 Unreal 控制层，支持 AI Agent 检查资产、编写 Blueprint 和 AnimBP、编辑关卡，并提供响应式事件和可撤销写入，适合评估比直接执行命令更结构化的编辑器自动化。
+  类型化编辑器桥接，可检查资产、编写蓝图和动画蓝图，并可撤销关卡改动。构建矩阵覆盖 UE 5.3–5.8，[部分工具要求 UE 5.7+](https://github.com/TornLux/UnrealBridge/blob/main/docs/version-compatibility.md)。
+
+- **[Kismet](https://github.com/kismetai-io/Kismet)** · ★ 13 · Apache-2.0（v0.10.0 起） · UE5.6–5.9
+
+  内置于 Unreal Editor 的 AI Agent，支持自选模型提供商，可检查、编辑和编译蓝图、动画蓝图、材质与 UMG 控件。其[本地 MCP 服务](https://kismetai.io/docs/mcp-server)随编辑器运行，写入需要对应资产目录的授权。
 
 ### 📚 Agent Skill
 
-- **[unreal-engine-skills](https://github.com/quodsoler/unreal-engine-skills)** · ★ 325 · MIT · UE5
+- **[unreal-engine-skills](https://github.com/quodsoler/unreal-engine-skills)** · ★ 483 · MIT · 面向 UE5.8
 
-  收集 27 个 Unreal C++ Skill，覆盖 Gameplay、渲染、网络、动画等方向，兼容 Claude Code、Cursor、Windsurf 及其他支持 Agent Skills 规范的 Agent。
+  收录 31 个 Unreal C++ Skill，覆盖 Gameplay、渲染、网络、动画等方向。上游使用 UE 5.8 编译验证 C++ 示例。适用于支持 Agent Skills 规范的客户端。
 
 ### 💬 Claude 集成
 
-- **[UnrealClaude](https://github.com/Natfii/UnrealClaude)** · ★ 890 · MIT（README 徽章声明） · UE5.7
+- **[Unreal Engine Skills for Claude Code](https://github.com/EpicGames/unreal-engine-skills-for-claude-code-plugin)** · ★ 2,048 · MIT · UE5.8+（原生 MCP）
 
-  面向 Unreal Engine 5.7 的 Claude Code CLI 集成，将 UE 文档上下文直接提供给编辑器，适合在真实 Unreal 工程中尝试 AI 辅助代码理解和实现。
+  Epic Games 提供的 Claude Code 插件，用于连接 Unreal Editor 内置的实验性 MCP 服务，并提供连接配置和编辑器工具使用相关的 Skill。
+
+- **[UnrealClaude](https://github.com/Natfii/UnrealClaude)** · ★ 1,071 · MIT · UE5.7
+
+  将 Claude Code CLI 集成到 Unreal Editor，提供 UE 文档上下文，并通过 MCP 开放编辑器工具。
 
 ### 🔌 MCP 服务与桥接
 
-- **[unreal-mcp](https://github.com/chongdashu/unreal-mcp)** · ★ 2,067 · MIT（README 声明） · UE5.5+
+- **[unreal-mcp](https://github.com/chongdashu/unreal-mcp)** · ★ 2,134 · MIT（README 声明） · UE5.5+
 
-  通过 MCP 让 Cursor、Windsurf、Claude Desktop 等 AI 客户端使用自然语言控制 Unreal Engine，可参考其 AI 到编辑器的命令循环设计。
-- **[UnrealMCP](https://github.com/kvick-games/UnrealMCP)** · ★ 604 · MIT · UE5
+  实验性的 Python MCP 服务与 C++ 编辑器插件，支持 Actor 和蓝图操作，附带 UE 5.5 示例工程。
+- **[UnrealMCP](https://github.com/kvick-games/UnrealMCP)** · ★ 616 · MIT（见 README） · UE5.5（上游实测）
 
-  连接 AI Agent 与 Unreal 的 MCP 桥接，适合比较 Agent、MCP 传输层和 Unreal 侧桥接在编辑器自动化工作流中的职责划分。
-- **[Unreal_mcp](https://github.com/ChiR24/Unreal_mcp)** · ★ 846 · MIT · UE5
+  由 Python MCP 桥接和 Unreal 编辑器插件组成，可检查场景、创建对象并修改 Actor 变换。
+- **[EngineWire](https://github.com/ChiR24/Unreal_mcp)** · ★ 1,073 · MIT · UE5.0–5.8
 
-  使用 TypeScript 和 C++ 构建的 MCP 服务，通过 Unreal 原生 C++ Automation Bridge 插件工作，适合研究如何将原生编辑器自动化能力暴露给 AI 助手。
-- **[UE5-MCP](https://github.com/VedantRGosavi/UE5-MCP)** · ★ 424 · MIT 模板（占位内容） · UE5
+  原名 Unreal_mcp。原生 C++ 编辑器插件通过 Streamable HTTP 提供 MCP，并为使用 stdio 的客户端提供可选的 Node.js 代理。
+- **[ue-mcp](https://github.com/db-lyon/ue-mcp)** · ★ 526 · MIT · UE5.4–5.9（Windows）/ UE5.6+（macOS 和 Linux）
 
-  面向 Unreal Engine 5 的 MCP 集成，重点是将引擎操作提供给 AI 客户端，适合测试功能边界相对聚焦的 Agent 控制方案。
-- **[ue-mcp](https://github.com/db-lyon/ue-mcp)** · ★ 295 · MIT · UE5
+  用于工程检查、资产操作和编辑器自动化的 MCP 工具集。UE 5.8 起也可调用 Epic 原生编辑器工具。
+- **[monolith](https://github.com/tumourlove/monolith)** · ★ 383 · MIT · UE5.7–5.8
 
-  将完整 Unreal Engine 开发工具集暴露为 MCP 工具，适合比较覆盖项目检查、资产操作和编辑器自动化的更广工具面。
-- **[monolith](https://github.com/tumourlove/monolith)** · ★ 285 · MIT · UE5.7+
+  原生 C++ MCP 插件，提供蓝图、材质、Niagara、动画、UI 和 Gameplay 系统的读写工具。
+- **[Unreal-MCP](https://github.com/IvanMurzak/Unreal-MCP)** · ★ 65 · Apache-2.0（核心） · UE5.5–5.8
 
-  基于原生 C++ 的 MCP 插件，为 AI 助手提供 Blueprint、Material、Niagara、Animation、Mesh、AI、GAS、UI、Audio 等内容的读写能力，适合作为大规模编辑器 Agent 工作流参考。
-- **[Unreal-MCP](https://github.com/IvanMurzak/Unreal-MCP)** · ★ 27 · Apache-2.0 · UE5.7+
+  通过 C++ 插件和 .NET sidecar 将 Agent 接入 Unreal 编辑器和运行时，提供本地 MCP 选项和 CLI。随附的 RQL 和 Code-Exec 采用 PolyForm Shield 1.0.0。[许可证说明](https://github.com/IvanMurzak/Unreal-MCP#license)。
 
-  通过 C++ 插件和 .NET sidecar，将 Claude、Cursor、GitHub Copilot、Gemini 等 Agent 连接到 Unreal 编辑器与运行时的开源 MCP 服务。
+- **[PinWright](https://github.com/PinWright/pinwright-ue)** · ★ 18 · MIT · UE5.3–5.8
+
+  Unreal Editor 本地 MCP 插件，可将蓝图、材质和 Control Rig 图表转换成可编辑文本，再写回图表。支持在编辑器内试玩时发送输入、查看运行状态和日志。[Windows 发布包](https://github.com/PinWright/pinwright-ue/releases/tag/v1.0.0)。
 
 ### ✨ 生成式 AI
 
-- **[UnrealGenAISupport](https://github.com/prajwalshettydev/UnrealGenAISupport)** · ★ 638 · MIT · UE5
+- **[UnrealGenAISupport](https://github.com/prajwalshettydev/UnrealGenAISupport)** · ★ 690 · MIT · UE5.4–5.7+（上游声明）
 
-  面向 LLM 和生成式 AI 模型集成的 UE5 插件，并支持通过 MCP 连接 AI 能力与 Unreal 工作流，适合原型验证 AI 驱动的游戏功能和模型驱动的交互。
-- **[OpenAI-Api-Unreal](https://github.com/KellanM/OpenAI-Api-Unreal)** · ★ 769 · MIT · UE5
+  将大语言模型和其他生成模型接入 Gameplay 的 Unreal 插件。免费版仍提供 MCP 工具，上游已暂停该功能的开发。
+- **[OpenAI-Api-Unreal](https://github.com/KellanM/OpenAI-Api-Unreal)** · ★ 769 · MIT · UE4.26–4.27 / UE5.0–5.3
 
-  Unreal 的 OpenAI API 集成，适合在 Unreal 工程中原型验证聊天、补全和模型辅助 Gameplay 功能，采用前请查看仓库支持的接口和配置要求。
-- **[Autonomix](https://github.com/PRQELT/Autonomix)** · ★ 204 · MIT · UE5
+  通过 Unreal Blueprint 调用 OpenAI API，提供聊天和文本补全接口。
+- **[Autonomix](https://github.com/PRQELT/Autonomix)** · ★ 220 · MIT · UE5.3+（实测 5.3–5.5）
 
-  面向 Unreal Engine 的 AI 开发助手，目标是通过自然语言创建 Blueprint、C++、关卡、材质、Widget 等编辑器内容，适合研究跨多个 Unreal 创作界面的 Agent。
+  使用自然语言操作 Unreal 编辑器的 Agent，可创建或编辑蓝图、C++、关卡、材质和控件。
 
-### 🧭 仿真与具身智能
+- **[Llama-Unreal](https://github.com/getnamo/Llama-Unreal)** · ★ 197 · MIT · UE5.7–5.8（有发布包）
 
-- **[AirSim](https://github.com/microsoft/AirSim)** · ★ 18,427 · MIT · UE4/Unity
+  为 Blueprint 提供运行时推理接口，可通过 llama.cpp 运行本地 GGUF 模型，或调用兼容 OpenAI 的端点。
 
-  Microsoft 开源的 Unreal/Unity 自动驾驶、无人机和机器人仿真器，提供传感器、车辆控制和虚拟环境能力，适合作为具身智能实验与仿真研究基础。
+- **[FANTASIA](https://github.com/antori/FANTASIA)** · ★ 36 · MIT（核心插件） · UE5.8（主分支）/ UE5.7（版本分支）/ UE5.6（插件发布版）
 
-### 🧠 跨引擎 Agent Skill
+  用于在蓝图中制作可对话 MetaHuman 的 Unreal 插件，提供本地 Whisper 语音识别、兼容 OpenAI 的模型端点和语音合成。可选的 NVIDIA 口型同步集成采用独立许可。
 
-- **[awesome-gamedev-agent-skills](https://github.com/gamedev-skills/awesome-gamedev-agent-skills)** · ★ 726 · Apache-2.0 · 含 UE4/UE5 条目
+- **[Comfy Textures](https://github.com/AlexanderDzhoganov/ComfyTextures)** · ★ 691 · MIT · UE5.x（上游声明）
 
-  收集 67 个可移植的游戏开发 Skill，覆盖 Unreal、Unity、Godot 等引擎。其中的 Unreal 条目适合在 Agent 需要路由化、可复用 Skill 格式而不是一次性提示词时参考。
+  将 Unreal Editor 连接到 ComfyUI，使用扩散模型生成和细化场景贴图，支持基于摄像机的贴图投影与局部重绘。
 
 ## 收录原则
 
-本索引链接公开项目并保留原作者归属。使用前请查看项目许可证、支持的 Unreal Engine 版本、依赖、活跃度和文档；不收录 SeeleAI 的私有仓库和闭源服务。
+本目录收录专为 Unreal Engine AI 与自动化工作流开发的公开项目。条目应提供可使用的工具或 Agent Skill，并注明许可证和 Unreal Engine 兼容性。具体平台与版本以项目文档和发布说明为准。
 
 ## 贡献
 
-提交公开仓库链接、许可证、支持的 UE 版本和 AI 或自动化工作流简介。
+提交公开仓库链接、许可证、支持的 UE 版本，以及该项目在 Unreal Engine 中的 AI 或自动化用途简介。

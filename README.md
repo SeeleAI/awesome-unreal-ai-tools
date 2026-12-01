@@ -22,90 +22,99 @@ Try [SeeleAI Unreal Game Creator](https://www.seeles.ai/features/create/unreal-g
 
 ## SeeleAI open-source plugins
 
-- **[seele-scatter-regions](https://github.com/SeeleAI/seele-scatter-regions)** · ★ 6 · MIT · Not stated
+- **[seele-scatter-regions](https://github.com/SeeleAI/seele-scatter-regions)** · ★ 7 · MIT · UE5.5 / 5.8 (Win64)
 
-  An open-source SeeleAI Unreal plugin project for region-based scattering workflows. It is a public example of how procedural placement and art-oriented editor workflows can be organized around Unreal.
-- **[Seele-art-unreal](https://github.com/SeeleAI/Seele-art-unreal)** · ★ 2 · MIT · Not stated
+  A region-based scattering plugin that uses seeds and Static Mesh recipes to place villages, farms, and cemeteries.
+- **[Seele-art-unreal](https://github.com/SeeleAI/Seele-art-unreal)** · ★ 2 · MIT · UE5.5 / 5.8 (Win64)
 
-  An open-source SeeleAI Unreal art and workflow plugin project. It gives artists and technical users a public reference for exploring reusable Unreal art-production utilities and automation patterns.
+  An editor plugin that imports assets from Seele Web, including FBX, GLB, glTF, and OBJ, with optional textures.
 
 ## Featured AI tools
 
-> ★ Star counts checked on 2026-08-29; they may change over time.
+> ★ GitHub star counts were checked on 2026-12-01.
 
 ### 🧩 Editor toolsets
 
-- **[VibeUE](https://github.com/kevinpbuckley/VibeUE)** · ★ 638 · MIT · UE5.8+
+- **[VibeUE](https://github.com/kevinpbuckley/VibeUE)** · ★ 847 · MIT · UE5.9 Preview / UE5.8
 
-  An Unreal Engine vibe-coding tool that combines MCP-based editor control with an AI-assisted development workflow. It is suited to natural-language project interaction, rapid prototyping, and exploring how an AI toolset can sit inside the editor workflow.
-- **[UnrealBridge](https://github.com/TornLux/UnrealBridge)** · ★ 297 · MIT · UE5
+  Extends Unreal’s native MCP with editor toolsets and domain skills. The main branch targets UE 5.9 Preview. Use the [`5-8` branch](https://github.com/kevinpbuckley/VibeUE/tree/5-8) for UE 5.8.
+- **[UnrealBridge](https://github.com/TornLux/UnrealBridge)** · ★ 316 · MIT · UE5.3+
 
-  A typed control surface that lets AI agents introspect assets, author Blueprints and AnimBPs, and edit levels with reactive events and undoable writes. It is useful for evaluating safer, more structured editor automation than raw command execution.
+  A typed editor bridge for inspecting assets, authoring Blueprints and Animation Blueprints, and editing levels with undo support. Its build matrix covers UE 5.3–5.8, and [some tools require UE 5.7+](https://github.com/TornLux/UnrealBridge/blob/main/docs/version-compatibility.md).
+
+- **[Kismet](https://github.com/kismetai-io/Kismet)** · ★ 13 · Apache-2.0 (v0.10.0+) · UE5.6–5.9
+
+  An in-editor AI agent that uses your own model provider to inspect, edit, and compile Blueprints, Animation Blueprints, materials, and UMG widgets. Its [local MCP server](https://kismetai.io/docs/mcp-server) runs inside Unreal Editor and requires folder-scoped grants for edits.
 
 ### 📚 Agent skills
 
-- **[unreal-engine-skills](https://github.com/quodsoler/unreal-engine-skills)** · ★ 325 · MIT · UE5
+- **[unreal-engine-skills](https://github.com/quodsoler/unreal-engine-skills)** · ★ 483 · MIT · UE5.8 target
 
-  A structured set of 27 Unreal C++ skills covering gameplay, rendering, networking, animation, and more. It works with Claude Code, Cursor, Windsurf, and any agent that supports the Agent Skills specification.
+  A collection of 31 Unreal C++ skills for gameplay, rendering, networking, animation, and more. Upstream compiles its C++ examples against UE 5.8. Works with clients that support the Agent Skills specification.
 
 ### 💬 Claude integrations
 
-- **[UnrealClaude](https://github.com/Natfii/UnrealClaude)** · ★ 890 · MIT (README badge) · UE5.7
+- **[Unreal Engine Skills for Claude Code](https://github.com/EpicGames/unreal-engine-skills-for-claude-code-plugin)** · ★ 2,048 · MIT · UE5.8+ (native MCP)
 
-  Claude Code CLI integration for Unreal Engine 5.7 with built-in UE documentation context directly in the editor. Use it to experiment with AI-assisted code understanding and implementation inside a real Unreal project.
+  Epic Games’ Claude Code plugin for connecting to Unreal Editor’s experimental, built-in MCP server. It includes skills for setting up the connection and working with editor toolsets.
+
+- **[UnrealClaude](https://github.com/Natfii/UnrealClaude)** · ★ 1,071 · MIT · UE5.7
+
+  An Unreal Editor integration for the Claude Code CLI that provides UE documentation context and exposes editor tools through MCP.
 
 ### 🔌 MCP servers & bridges
 
-- **[unreal-mcp](https://github.com/chongdashu/unreal-mcp)** · ★ 2,067 · MIT (README declaration) · UE5.5+
+- **[unreal-mcp](https://github.com/chongdashu/unreal-mcp)** · ★ 2,134 · MIT (README declaration) · UE5.5+
 
-  An MCP server that lets AI assistant clients such as Cursor, Windsurf, and Claude Desktop control Unreal Engine through natural language. It provides a useful reference for designing an AI-to-editor command loop.
-- **[UnrealMCP](https://github.com/kvick-games/UnrealMCP)** · ★ 604 · MIT · UE5
+  An experimental Python MCP server and C++ editor plugin for actor and Blueprint operations. Includes a UE 5.5 starter project.
+- **[UnrealMCP](https://github.com/kvick-games/UnrealMCP)** · ★ 616 · MIT (in README) · UE5.5 (upstream-tested)
 
-  An MCP bridge that allows AI agents to control Unreal. It is useful for comparing the responsibilities of the agent, MCP transport, and Unreal-side bridge in an editor automation workflow.
-- **[Unreal_mcp](https://github.com/ChiR24/Unreal_mcp)** · ★ 846 · MIT · UE5
+  A Python MCP bridge and Unreal editor plugin for inspecting a scene, creating objects, and changing actor transforms.
+- **[EngineWire](https://github.com/ChiR24/Unreal_mcp)** · ★ 1,073 · MIT · UE5.0–5.8
 
-  A comprehensive MCP server built with TypeScript and C++ that uses Unreal's native C++ Automation Bridge plugin. It is a useful reference for exposing native editor automation capabilities to AI assistants.
-- **[UE5-MCP](https://github.com/VedantRGosavi/UE5-MCP)** · ★ 424 · MIT template (placeholder) · UE5
+  A native C++ editor plugin, formerly Unreal_mcp, that serves MCP over Streamable HTTP. A Node.js proxy is available for clients that use stdio.
+- **[ue-mcp](https://github.com/db-lyon/ue-mcp)** · ★ 526 · MIT · UE5.4–5.9 (Windows) / UE5.6+ (macOS and Linux)
 
-  An MCP integration for Unreal Engine 5 that focuses on making engine operations available to an AI client. It is a good fit for testing a focused agent-controlled setup with a relatively small surface area.
-- **[ue-mcp](https://github.com/db-lyon/ue-mcp)** · ★ 295 · MIT · UE5
+  An MCP toolkit for project inspection, assets, and editor automation. On UE 5.8 and newer it also exposes Epic’s native editor tools.
+- **[monolith](https://github.com/tumourlove/monolith)** · ★ 383 · MIT · UE5.7–5.8
 
-  A complete Unreal Engine development toolkit exposed as MCP tools. It is useful when comparing a broader tool surface for project inspection, asset operations, and editor automation.
-- **[monolith](https://github.com/tumourlove/monolith)** · ★ 285 · MIT · UE5.7+
+  A native C++ MCP plugin offering read and write tools for Blueprints, materials, Niagara, animation, UI, and gameplay systems.
+- **[Unreal-MCP](https://github.com/IvanMurzak/Unreal-MCP)** · ★ 65 · Apache-2.0 (core) · UE5.5–5.8
 
-  A native C++ MCP plugin offering AI assistants read/write access across Blueprints, Materials, Niagara, Animation, Mesh, AI, GAS, UI, Audio, and more. Its large namespace coverage makes it a reference for ambitious in-editor agent workflows.
-- **[Unreal-MCP](https://github.com/IvanMurzak/Unreal-MCP)** · ★ 27 · Apache-2.0 · UE5.7+
+  Connects agents to Unreal Editor and the runtime through a C++ plugin and .NET sidecar, with a local MCP option and CLI. Bundled RQL and Code-Exec use PolyForm Shield 1.0.0. [License details](https://github.com/IvanMurzak/Unreal-MCP#license).
 
-  An open-source MCP server connecting agents such as Claude, Cursor, GitHub Copilot, and Gemini to the Unreal editor and runtime through a C++ plugin and .NET sidecar.
+- **[PinWright](https://github.com/PinWright/pinwright-ue)** · ★ 18 · MIT · UE5.3–5.8
+
+  A local Unreal Editor MCP plugin that round-trips Blueprint, material, and Control Rig graphs through editable text. Its Play In Editor tools can send input and inspect live state and logs. [Windows builds](https://github.com/PinWright/pinwright-ue/releases/tag/v1.0.0).
 
 ### ✨ Generative AI
 
-- **[UnrealGenAISupport](https://github.com/prajwalshettydev/UnrealGenAISupport)** · ★ 638 · MIT · UE5
+- **[UnrealGenAISupport](https://github.com/prajwalshettydev/UnrealGenAISupport)** · ★ 690 · MIT · UE5.4–5.7+ (upstream)
 
-  A UE5 plugin focused on LLM and generative-AI model integration, with MCP support for connecting AI capabilities to Unreal workflows. It is aimed at prototyping AI-powered game features and experimenting with model-driven interactions.
-- **[OpenAI-Api-Unreal](https://github.com/KellanM/OpenAI-Api-Unreal)** · ★ 769 · MIT · UE5
+  An Unreal plugin for integrating LLMs and other generative models into gameplay. The free plugin’s MCP tools are available with development paused upstream.
+- **[OpenAI-Api-Unreal](https://github.com/KellanM/OpenAI-Api-Unreal)** · ★ 769 · MIT · UE4.26–4.27 / UE5.0–5.3
 
-  An Unreal integration for the OpenAI API, useful for prototyping chat, completion, and model-assisted gameplay features inside an Unreal project. Check the repository's supported endpoints and setup requirements before use.
-- **[Autonomix](https://github.com/PRQELT/Autonomix)** · ★ 204 · MIT · UE5
+  An OpenAI API integration exposing chat and completion calls to Unreal Blueprints.
+- **[Autonomix](https://github.com/PRQELT/Autonomix)** · ★ 220 · MIT · UE5.3+ (tested on 5.3–5.5)
 
-  An AI developer for Unreal Engine that aims to create Blueprints, C++, levels, materials, widgets, and other editor content through natural language. It is useful for studying an agent that acts across multiple Unreal authoring surfaces.
+  A natural-language editor agent that can create or edit Blueprints, C++, levels, materials, and widgets.
 
-### 🧭 Simulation & embodied AI
+- **[Llama-Unreal](https://github.com/getnamo/Llama-Unreal)** · ★ 197 · MIT · UE5.7–5.8 (release builds)
 
-- **[AirSim](https://github.com/microsoft/AirSim)** · ★ 18,427 · MIT · UE4/Unity
+  Blueprint-accessible runtime inference using local GGUF models through llama.cpp or an OpenAI-compatible endpoint.
 
-  Microsoft's open-source Unreal/Unity simulator for autonomous vehicles, drones, and robotics. Its sensor, vehicle-control, and virtual-environment capabilities make it a substantial foundation for embodied-AI experiments and simulation research.
+- **[FANTASIA](https://github.com/antori/FANTASIA)** · ★ 36 · MIT (core plugin) · UE5.8 (main) / UE5.7 (branch) / UE5.6 (plugin release)
 
-### 🧠 Cross-engine agent skills
+  An Unreal plugin for building conversational MetaHumans in Blueprints. It combines local Whisper speech recognition, OpenAI-compatible model endpoints, and text-to-speech. The optional NVIDIA lip-sync integration has separate licensing.
 
-- **[awesome-gamedev-agent-skills](https://github.com/gamedev-skills/awesome-gamedev-agent-skills)** · ★ 726 · Apache-2.0 · UE4/UE5 entries
+- **[Comfy Textures](https://github.com/AlexanderDzhoganov/ComfyTextures)** · ★ 691 · MIT · UE5.x (upstream declaration)
 
-  A curated set of 67 portable game-development skills covering Unreal, Unity, Godot, and other engines. The Unreal entries are useful when an agent needs a routed, reusable skill format instead of one-off prompts.
+  Connects Unreal Editor to ComfyUI to generate and refine scene textures using diffusion models. It supports camera-based texture projection and inpainting.
 
 ## Curation principles
 
-This index links to public projects and preserves attribution to their original authors. Check each project's license, supported Unreal Engine versions, dependencies, activity, and documentation before use. We do not include SeeleAI's private repositories or closed-source services.
+This catalog lists public projects built specifically for Unreal Engine AI and automation workflows. Each entry should provide a usable tool or Agent Skill with a documented license and Unreal Engine compatibility. Check upstream documentation and release notes for platform and version details.
 
 ## Contributing
 
-Submit a public repository URL, license information, supported UE version, and a short description of the AI or automation workflow.
+Submit a public repository URL, license information, supported UE versions, and a short description of the Unreal Engine AI or automation workflow.
